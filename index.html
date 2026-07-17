@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="color-scheme" content="light" />
+  <meta name="supported-color-schemes" content="light" />
+  <title>Before September sneaks up on you</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+    table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+    img { -ms-interpolation-mode: bicubic; border: 0; outline: none; text-decoration: none; }
+    body { margin: 0; padding: 0; background-color: #F0EDE8; }
+
+    .email-body { font-family: 'Plus Jakarta Sans', Arial, sans-serif; background-color: #F0EDE8; }
+    .wrapper { width: 100%; background-color: #F0EDE8; padding: 32px 0 48px; }
+    .container { max-width: 600px; margin: 0 auto; background-color: #F7F4EF; border-radius: 8px; overflow: hidden; }
+    .inner { padding: 40px 48px; }
+
+    .header { padding: 24px 48px; border-bottom: 1px solid #EDE9E1; background-color: #F7F4EF; }
+
+    .body-text { font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-size: 15px; line-height: 1.8; color: #1C1C1C; margin: 0 0 18px 0; }
+    .opener { font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-size: 14px; line-height: 1.8; color: #6B6560; font-style: italic; margin: 0 0 24px 0; padding-bottom: 20px; border-bottom: 1px solid #EDE9E1; }
+
+    .section-label { font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; color: #3D5C52; margin: 0 0 14px 0; display: block; }
+    .divider { border: none; border-top: 1px solid #EDE9E1; margin: 32px 0; }
+
+    .checks-wrapper { background-color: #EDE9E1; border-radius: 8px; padding: 24px 24px 8px; margin: 20px 0 24px; }
+    .check-row { display: table; width: 100%; margin-bottom: 20px; table-layout: fixed; }
+    .check-num-cell { display: table-cell; width: 32px; vertical-align: top; padding-top: 2px; }
+    .check-num-inner { width: 24px; height: 24px; background-color: #3D5C52; border-radius: 50%; text-align: center; line-height: 24px; font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-size: 11px; font-weight: 700; color: #F7F4EF; }
+    .check-text-cell { display: table-cell; vertical-align: top; padding-left: 12px; font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-size: 14px; line-height: 1.75; color: #1C1C1C; }
+
+    .inline-cta { font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-size: 14px; line-height: 1.75; color: #1C1C1C; margin: 0 0 0 0; }
+    .inline-cta a { color: #3D5C52; font-weight: 600; text-decoration: none; }
+
+    .tier-block { margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #EDE9E1; }
+    .tier-block:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+    .tier-label { font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: #3D5C52; margin: 0 0 6px 0; display: block; }
+    .tier-text { font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-size: 14px; line-height: 1.75; color: #1C1C1C; margin: 0; }
+    .tier-tags { margin-top: 10px; }
+    .tag { display: inline-block; background-color: #EDE9E1; border-radius: 4px; padding: 3px 10px; margin: 0 4px 6px 0; font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-size: 12px; font-weight: 600; color: #3D5C52; }
+
+    .pullquote { border-left: 3px solid #3D5C52; padding: 6px 0 6px 20px; margin: 0 0 24px 0; font-family: 'DM Serif Display', Georgia, serif; font-size: 18px; line-height: 1.55; font-style: italic; color: #3D5C52; }
+
+    .partner-intro { font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-size: 14px; line-height: 1.75; color: #1C1C1C; margin: 0 0 20px 0; padding: 16px 20px; background-color: #EDE9E1; border-radius: 6px; }
+    .partner-block { margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #EDE9E1; }
+    .partner-block:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+    .partner-name { font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-size: 13px; font-weight: 700; color: #1C1C1C; margin: 0 0 6px 0; display: block; }
+    .partner-text { font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-size: 14px; line-height: 1.75; color: #1C1C1C; margin: 0; }
+
+    .cta-block { background-color: #EDE9E1; border-radius: 8px; padding: 28px 28px 24px; margin: 8px 0 0; }
+    .cta-headline { font-family: 'DM Serif Display', Georgia, serif; font-size: 20px; color: #1C1C1C; margin: 0 0 4px 0; line-height: 1.4; }
+    .cta-slots { font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; color: #3D5C52; margin: 0 0 14px 0; display: block; }
+    .cta-sub { font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-size: 14px; line-height: 1.75; color: #1C1C1C; margin: 0 0 20px 0; }
+    .btn { display: inline-block; background-color: #3D5C52; color: #F7F4EF !important; font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-size: 14px; font-weight: 700; text-decoration: none; padding: 14px 28px; border-radius: 5px; letter-spacing: 0.2px; }
+    .cta-note { font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-size: 12px; color: #7A7470; margin: 14px 0 0 0; }
+
+    .signoff { font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-size: 15px; line-height: 1.7; color: #1C1C1C; margin: 28px 0 4px 0; }
+    .signoff-name { font-family: 'DM Serif Display', Georgia, serif; font-size: 20px; color: #1C1C1C; margin: 10px 0 2px 0; }
+    .signoff-title { font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-size: 12px; color: #9A9390; margin: 0; }
+
+    .ps-block { margin-top: 24px; padding-top: 24px; border-top: 1px solid #EDE9E1; }
+    .ps-text { font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-size: 13px; line-height: 1.75; color: #5A5754; margin: 0; }
+    .ps-text strong { font-weight: 700; color: #1C1C1C; }
+
+    .footer { background-color: #1C1C1C; padding: 28px 48px; }
+    .footer-tagline { font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-size: 11px; color: #F7F4EF; opacity: 0.4; margin: 8px 0 0 0; }
+
+    #canspamBarWrapper, #canspamBarWrapper * { color: #F7F4EF !important; opacity: 0.5; }
+
+    @media only screen and (max-width: 640px) {
+      .wrapper { padding: 0 !important; }
+      .container { border-radius: 0 !important; width: 100% !important; }
+      .inner { padding: 28px 20px !important; }
+      .header { padding: 20px 20px !important; }
+      .footer { padding: 24px 20px !important; }
+      .cta-block { padding: 22px 18px 20px !important; }
+      .opener { font-size: 15px !important; }
+      .body-text { font-size: 16px !important; line-height: 1.75 !important; }
+      .section-label { font-size: 11px !important; }
+      .checks-wrapper { padding: 20px 16px 4px !important; }
+      .check-num-cell { width: 28px !important; }
+      .check-num-inner { width: 22px !important; height: 22px !important; line-height: 22px !important; font-size: 11px !important; }
+      .check-text-cell { font-size: 15px !important; line-height: 1.7 !important; padding-left: 10px !important; }
+      .inline-cta { font-size: 15px !important; }
+      .tier-label { font-size: 12px !important; }
+      .tier-text { font-size: 15px !important; line-height: 1.7 !important; }
+      .tag { font-size: 13px !important; padding: 5px 12px !important; margin: 0 4px 8px 0 !important; }
+      .pullquote { font-size: 17px !important; padding-left: 16px !important; }
+      .partner-intro { font-size: 15px !important; line-height: 1.7 !important; padding: 14px 16px !important; }
+      .partner-name { font-size: 15px !important; }
+      .partner-text { font-size: 15px !important; line-height: 1.7 !important; }
+      .cta-headline { font-size: 20px !important; }
+      .cta-slots { font-size: 11px !important; }
+      .cta-sub { font-size: 15px !important; line-height: 1.7 !important; }
+      .btn { display: block !important; text-align: center !important; padding: 16px 20px !important; font-size: 15px !important; }
+      .cta-note { font-size: 13px !important; }
+      .signoff { font-size: 16px !important; }
+      .signoff-name { font-size: 22px !important; }
+      .ps-text { font-size: 14px !important; line-height: 1.7 !important; }
+    }
+  </style>
+</head>
+<body class="email-body">
+<div class="wrapper">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+    <tr>
+      <td align="center" style="padding: 0 16px;">
+        <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0">
+
+          <!-- HEADER -->
+          <tr>
+            <td class="header">
+              <img src="https://images.squarespace-cdn.com/content/v1/6a452f715b763868b74a7596/46c6118e-5a81-478d-b435-42e3cdb7becf/headerlogo.png?format=2500w" width="160" height="36" alt="GetCanopy" style="display:block;" />
+            </td>
+          </tr>
+
+          <!-- BODY -->
+          <tr>
+            <td class="inner">
+
+              <p class="opener">I know - summer just got here. Bear with me for a second.</p>
+
+              <p class="body-text">Hey *|FNAME|*,</p>
+              <p class="body-text">It's Dave - hope the summer's been good to you so far, and if things have slowed down a little, that's actually what I want to talk about.</p>
+              <p class="body-text">Every year I see clients hit September wishing they'd used the summer differently. Not because they didn't care about growing - but because the things that actually drive growth don't turn on like a light switch.</p>
+              <p class="body-text">Google Ads need 30-60 days to get out of their learning phase. Meta campaigns need time to find their audience, test different hooks and creative angles, and start converting efficiently.</p>
+              <p class="body-text">The businesses that hit Q4 with momentum are almost always the ones that started early, while everyone else was waiting. July is when that window is still wide open.</p>
+
+              <hr class="divider" />
+
+              <span class="section-label">A few things worth an honest look</span>
+              <p class="body-text">Three questions worth sitting with:</p>
+
+              <div class="checks-wrapper">
+                <div class="check-row">
+                  <div class="check-num-cell"><div class="check-num-inner">1</div></div>
+                  <div class="check-text-cell">Can you answer "is my marketing paying for itself" with a real number rather than a feeling? If the honest answer is somewhere around "I think so," there's likely a gap between what you're spending and what your business is closing. That gap gets more expensive the longer it stays invisible.</div>
+                </div>
+                <div class="check-row">
+                  <div class="check-num-cell"><div class="check-num-inner">2</div></div>
+                  <div class="check-text-cell">If you're running paid ads, do you know which specific ad is producing revenue - not just clicks? Platforms will show you what's getting attention. They won't show you what's turning into money unless the system underneath is built to track it that far - which means budget is quietly going to the wrong places.</div>
+                </div>
+                <div class="check-row">
+                  <div class="check-num-cell"><div class="check-num-inner">3</div></div>
+                  <div class="check-text-cell">
+                    If you have a physical location, is your Google Business Profile doing real work for you? Most aren't - incomplete info, wrong categories, disconnected from any ad spend. And reviews matter more than most people realize: a steady stream of recent, positive reviews is one of the biggest factors in whether someone calls you or your competitor.
+                    <br /><br />
+                    For local businesses, it's one of the highest-return things you can have properly set up - and a lot of it can be automated so it's working in the background without adding anything to your plate.
+                  </div>
+                </div>
+              </div>
+
+              <p class="body-text">If any of these landed, they're worth a conversation.</p>
+              <p class="inline-cta"><a href="https://calendly.com/dchisholm-getcanopy/30-mins-with-dave" target="_blank">Book a free 30-minute chat with me &rarr;</a></p>
+
+              <hr class="divider" />
+
+              <span class="section-label">What's new on my end</span>
+              <p class="body-text">GetCanopy looks pretty different than when we last worked together. The web and brand work is still going strong, but our scope has expanded across three areas that build on each other:</p>
+
+              <div style="margin: 20px 0;">
+
+                <div class="tier-block">
+                  <table role="presentation" cellpadding="0" cellspacing="0" style="margin-bottom: 8px;">
+                    <tr>
+                      <td style="width: 36px; vertical-align: middle;">
+                        <img src="https://images.squarespace-cdn.com/content/v1/6a452f715b763868b74a7596/34798f5b-15df-467b-9a3a-c6656bbeb433/icon-foundation.png?format=500w" width="28" height="28" alt="Foundation" style="display:block;" />
+                      </td>
+                      <td style="vertical-align: middle; padding-left: 10px;">
+                        <span class="tier-label">The Foundation</span>
+                      </td>
+                    </tr>
+                  </table>
+                  <p class="tier-text">The things that need to be solid before anything else is worth spending money on.</p>
+                  <div class="tier-tags">
+                    <span class="tag">Websites</span>
+                    <span class="tag">Branding</span>
+                    <span class="tag">Google Business Profile</span>
+                    <span class="tag">Analytics</span>
+                  </div>
+                </div>
+
+                <div class="tier-block">
+                  <table role="presentation" cellpadding="0" cellspacing="0" style="margin-bottom: 8px;">
+                    <tr>
+                      <td style="width: 36px; vertical-align: middle;">
+                        <img src="https://images.squarespace-cdn.com/content/v1/6a452f715b763868b74a7596/62875fae-0c15-4c46-b917-9c87705d990f/icon-reach.png?format=500w" width="28" height="28" alt="Reach" style="display:block;" />
+                      </td>
+                      <td style="vertical-align: middle; padding-left: 10px;">
+                        <span class="tier-label">Reaching New Customers</span>
+                      </td>
+                    </tr>
+                  </table>
+                  <p class="tier-text">The channels that get you in front of the right people - including how your business shows up when people search using AI tools like ChatGPT, Perplexity, and Google's AI Overviews. The way people find businesses is changing faster than most realize, and being visible in those places is becoming just as important as traditional search.</p>
+                  <div class="tier-tags">
+                    <span class="tag">Google Ads</span>
+                    <span class="tag">Meta Ads</span>
+                    <span class="tag">Email Marketing</span>
+                    <span class="tag">SEO + AI Search</span>
+                  </div>
+                </div>
+
+                <div class="tier-block">
+                  <table role="presentation" cellpadding="0" cellspacing="0" style="margin-bottom: 8px;">
+                    <tr>
+                      <td style="width: 36px; vertical-align: middle;">
+                        <img src="https://images.squarespace-cdn.com/content/v1/6a452f715b763868b74a7596/a30e48d3-a18b-4397-97ca-771d92082b00/icon-systems.png?format=2500w" width="28" height="28" alt="Systems" style="display:block;" />
+                      </td>
+                      <td style="vertical-align: middle; padding-left: 10px;">
+                        <span class="tier-label">Systemizing and Scaling</span>
+                      </td>
+                    </tr>
+                  </table>
+                  <p class="tier-text">The systems that mean growth doesn't depend entirely on you showing up for every piece of it. If you're burning a lot of hours on a task, there's probably a better way to set it up once so it works <em>for</em> you.</p>
+                  <div class="tier-tags">
+                    <span class="tag">CRM and Lead Pipeline</span>
+                    <span class="tag">AI-Powered Automation</span>
+                    <span class="tag">Appointment Booking</span>
+                    <span class="tag">Reputation Management</span>
+                    <span class="tag">Reporting Dashboards</span>
+                  </div>
+                </div>
+
+              </div>
+
+              <hr class="divider" />
+
+              <span class="section-label">New: Partner Services</span>
+
+              <div class="pullquote">
+                Same single point of contact. More firepower behind the scenes.
+              </div>
+
+              <p class="partner-intro">Throughout 2026 I've been expanding our capabilities through a network of vetted specialists. I manage and coordinate everything - so the experience on your end stays exactly as you're used to, just with a broader set of capabilities available when you need them.</p>
+
+              <div style="margin-top: 8px;">
+
+                <div class="partner-block">
+                  <table role="presentation" cellpadding="0" cellspacing="0" style="margin-bottom: 8px;">
+                    <tr>
+                      <td style="width: 36px; vertical-align: middle;">
+                        <img src="https://images.squarespace-cdn.com/content/v1/6a452f715b763868b74a7596/dd03259a-3530-4a15-9b70-772da49077a4/icon-dev.png?format=2500w" width="28" height="28" alt="Development" style="display:block;" />
+                      </td>
+                      <td style="vertical-align: middle; padding-left: 10px;">
+                        <span class="partner-name">Full-Stack Development</span>
+                      </td>
+                    </tr>
+                  </table>
+                  <p class="partner-text">For projects that go beyond standard platforms - custom web applications, client portals, complex integrations, or anything that needs senior technical execution. The development partner I work with is a Canadian team with over a decade of experience across industries including finance, healthcare, and media. Practical, transparent, and built around getting things done properly the first time.</p>
+                </div>
+
+                <div class="partner-block">
+                  <table role="presentation" cellpadding="0" cellspacing="0" style="margin-bottom: 8px;">
+                    <tr>
+                      <td style="width: 36px; vertical-align: middle;">
+                        <img src="https://images.squarespace-cdn.com/content/v1/6a452f715b763868b74a7596/d836dc2f-6d90-43cc-826f-0e5161562f31/icon-social.png?format=500w" width="28" height="28" alt="Social" style="display:block;" />
+                      </td>
+                      <td style="vertical-align: middle; padding-left: 10px;">
+                        <span class="partner-name">Social Content Creation</span>
+                      </td>
+                    </tr>
+                  </table>
+                  <p class="partner-text">Building a real content presence takes longer than most people expect. If you want organic social working for you in the fall, the strategy, content library, and publishing cadence need to start now. Full service: strategy, scheduling, community management, monthly reporting, and content creation.</p>
+                </div>
+
+                <div class="partner-block">
+                  <table role="presentation" cellpadding="0" cellspacing="0" style="margin-bottom: 8px;">
+                    <tr>
+                      <td style="width: 36px; vertical-align: middle;">
+                        <img src="https://images.squarespace-cdn.com/content/v1/6a452f715b763868b74a7596/917f0e5f-550c-49a9-b8af-3b7ba7cd1229/icon-video.png?format=2500w" width="28" height="28" alt="Video" style="display:block;" />
+                      </td>
+                      <td style="vertical-align: middle; padding-left: 10px;">
+                        <span class="partner-name">Videography</span>
+                      </td>
+                    </tr>
+                  </table>
+                  <p class="partner-text">Video content produced now becomes your ad creative, your website media, and your social content for the months ahead - and it tends to be the asset clients wish they'd invested in sooner. Covering corporate, event, documentary-style production, and social content.</p>
+                </div>
+
+              </div>
+
+              <hr class="divider" />
+
+              <div class="cta-block">
+                <p class="cta-headline">Free 30-Minute Marketing Review</p>
+                <span class="cta-slots">July slots now open</span>
+                <p class="cta-sub">No pitch, no agenda - just a clear picture of where things stand. Whether you're running active campaigns and want a second set of eyes, or you haven't really started yet and aren't sure where to begin, both are completely valid starting points.</p>
+                <a href="https://calendly.com/dchisholm-getcanopy/30-mins-with-dave" target="_blank" class="btn">Book your free review</a>
+                <p class="cta-note">Or just hit reply - happy to sort out a time that way too.</p>
+              </div>
+
+              <p class="signoff">Talk soon,</p>
+              <p class="signoff-name">Dave Chisholm</p>
+              <p class="signoff-title">GetCanopy</p>
+
+              <div class="ps-block">
+                <p class="ps-text"><strong>PS</strong> - If any of this is relevant to someone else you know, feel free to forward this along. And one more thing: I'm going to do a better job of staying in touch and sharing what we're working on. You can expect one of these a month at most - no filler, just things genuinely worth knowing about. If you'd rather not be on the list, just reply and let me know. No hard feelings at all.</p>
+              </div>
+
+            </td>
+          </tr>
+
+          <!-- FOOTER -->
+          <tr>
+            <td class="footer">
+              <img src="https://images.squarespace-cdn.com/content/v1/6a452f715b763868b74a7596/0dfefae8-471b-4837-9aab-3540a600ffd0/footerlogo.png?format=2500w" width="130" height="30" alt="GetCanopy" style="display:block;" />
+              <p class="footer-tagline">100% plant-based marketing.</p>
+            </td>
+          </tr>
+
+        </table>
+      </td>
+    </tr>
+  </table>
+</div>
+</body>
+</html>
